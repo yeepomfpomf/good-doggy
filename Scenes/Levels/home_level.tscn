@@ -8438,7 +8438,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.20331, 1.02733, 39.7712)
 curve = SubResource("Curve3D_hhlhq")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="LeightonSnacks/LivingRoomToLaundry"]
-transform = Transform3D(0.99863064, -4.9105474e-05, -0.052179772, 3.6379537e-12, 0.99999994, -0.00094107934, 0.052179493, 0.0009397988, 0.998636, 0, 0, 0)
+transform = Transform3D(0.9986305, -4.9105474e-05, -0.052179772, 3.6379532e-12, 0.99999994, -0.00094107934, 0.05217949, 0.0009397988, 0.998636, 0, 0, 0)
 use_model_front = true
 loop = false
 
@@ -8679,7 +8679,8 @@ grow_vertical = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="UI/Control"]
 texture_filter = 1
-position = Vector2(12, 32)
+position = Vector2(0, 60)
+scale = Vector2(1.25, 1.25)
 texture = ExtResource("42_l0iqm")
 
 [node name="GameState" type="Node" parent="."]
