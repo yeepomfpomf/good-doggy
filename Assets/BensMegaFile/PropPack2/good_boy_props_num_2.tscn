@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://c5vppeyhmtxlo"]
+
+[ext_resource type="PackedScene" uid="uid://bq2gxv1pdisvp" path="res://Assets/BensMegaFile/PropPack2/GoodBoyPropsNum2.glb" id="1_mts6i"]
+[ext_resource type="ArrayMesh" uid="uid://6ld12j044jkc" path="res://Assets/NonedibleFood/Paintings/LeightonDogMantlePiece/LeightonDogRuinedMantlePiece.tres" id="2_mkosp"]
+
+[node name="GoodBoyPropsNum2" instance=ExtResource("1_mts6i")]
+
+[node name="PaintingRuined" parent="." index="10"]
+mesh = ExtResource("2_mkosp")

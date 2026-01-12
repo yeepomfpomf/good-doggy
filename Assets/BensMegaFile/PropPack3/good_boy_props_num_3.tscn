@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://7dh4ki3ymenf"]
+
+[ext_resource type="PackedScene" uid="uid://dwrbsj5gi74xh" path="res://Assets/BensMegaFile/PropPack3/GoodBoyPropsNum3.glb" id="1_eywx7"]
+[ext_resource type="ArrayMesh" uid="uid://cm84en2hveg4e" path="res://Assets/Food/ComposhCookies/DogBiscuitsEmpty.tres" id="2_l30kl"]
+
+[node name="GoodBoyPropsNum3" instance=ExtResource("1_eywx7")]
+
+[node name="DogBiscuitsEmpty" parent="." index="7"]
+mesh = ExtResource("2_l30kl")

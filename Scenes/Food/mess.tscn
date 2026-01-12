@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc6ipdbeeuk4h"]
+
+[ext_resource type="Script" uid="uid://dspre5ccgi35d" path="res://Scripts/Food/mess.gd" id="1_e84ad"]
+
+[node name="TestMess" type="RigidBody3D"]
+process_mode = 4
+visible = false
+disable_mode = 1
+collision_layer = 8
+script = ExtResource("1_e84ad")

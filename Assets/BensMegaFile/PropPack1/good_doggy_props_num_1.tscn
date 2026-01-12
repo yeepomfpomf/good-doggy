@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3 uid="uid://cj0w43nybbest"]
+
+[ext_resource type="PackedScene" uid="uid://cqvynginon0ir" path="res://Assets/BensMegaFile/PropPack1/GoodDoggyPropsNum1.glb" id="1_30ni4"]
+[ext_resource type="ArrayMesh" uid="uid://ct5l0ertyalb7" path="res://HatMess.tres" id="2_k3bns"]
+[ext_resource type="ArrayMesh" uid="uid://b56kc8xno6v6w" path="res://Assets/Owner/Owner.tres" id="2_ypt8h"]
+
+[node name="GoodDoggyPropsNum1" instance=ExtResource("1_30ni4")]
+
+[node name="Owner" parent="." index="1"]
+mesh = ExtResource("2_ypt8h")
+
+[node name="CapRuined" parent="." index="45"]
+mesh = ExtResource("2_k3bns")

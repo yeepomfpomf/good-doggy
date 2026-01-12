@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://bpbxlvn25nlhu"]
+
+[ext_resource type="Script" uid="uid://c80i63dj0rjjl" path="res://Scripts/Food/Food.gd" id="1_pg7jv"]
+[ext_resource type="ArrayMesh" uid="uid://cqob6881yr00h" path="res://Assets/Food/Steak/White Steak.obj" id="2_sedc4"]
+[ext_resource type="PackedScene" uid="uid://rr8ik8trwa2" path="res://Scenes/Food/mess_controller.tscn" id="3_ihik7"]
+[ext_resource type="PackedScene" uid="uid://c5cuwrym4f8bp" path="res://Scenes/Food/Steak/Mess/SteakBone.tscn" id="4_hehrb"]
+[ext_resource type="Script" uid="uid://3v23orkcprqc" path="res://Scripts/SoundPlayer/SoundPlayer.gd" id="5_4ob71"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sedc4"]
+size = Vector3(1.69542, 0.391663, 1.33716)
+
+[node name="Steak" type="Node3D" node_paths=PackedStringArray("area3d", "rootNode", "messController")]
+script = ExtResource("1_pg7jv")
+area3d = NodePath("Area3D")
+rootNode = NodePath(".")
+messController = NodePath("MessController")
+metadata/_custom_type_script = "uid://c80i63dj0rjjl"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.500979, 0, 0)
+mesh = ExtResource("2_sedc4")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("BoxShape3D_sedc4")
+
+[node name="MessController" parent="." instance=ExtResource("3_ihik7")]
+messObjectCount = Dictionary[PackedScene, int]({
+ExtResource("4_hehrb"): 1
+})
+
+[node name="MessSound" type="AudioStreamPlayer3D" parent="MessController"]
+script = ExtResource("5_4ob71")
+metadata/_custom_type_script = "uid://3v23orkcprqc"
+
+[node name="DestroySound" type="AudioStreamPlayer3D" parent="."]
+script = ExtResource("5_4ob71")
+metadata/_custom_type_script = "uid://3v23orkcprqc"

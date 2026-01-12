@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://c5cuwrym4f8bp"]
+
+[ext_resource type="Script" uid="uid://dspre5ccgi35d" path="res://Scripts/Food/mess.gd" id="1_xderw"]
+[ext_resource type="ArrayMesh" uid="uid://frbkseh0fw62" path="res://Assets/Food/Steak/SteakBoneMesh.tres" id="2_xderw"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wqxr1"]
+points = PackedVector3Array(2.00263, -1.15678, -0.188838, 4.67081, 1.06676, 0.922497, 4.67081, 1.06676, -1.07821, 13.1195, -0.26723, -0.633415, 1.33472, -1.15678, 1.14489, 13.1195, 0.621881, 0.7001, 1.33472, 1.06676, -1.07821, 1.33472, -1.15678, -1.07821, 1.33472, 1.06676, 1.14489, 13.1195, -0.26723, 0.7001, 13.1195, 0.621881, -0.633415, 4.22669, -0.934336, -1.07821, 2.89202, 1.06676, 1.14489, 9.55959, 0.844322, -0.855812, 2.89202, -0.934336, 1.14489, 10.006, -0.0450071, -0.855812, 1.77999, -1.15678, 1.14489, 9.55959, 0.844322, 0.7001, 1.77999, -1.15678, -1.07821, 10.006, 0.621881, -0.855812, 4.67081, -0.0450071, -1.07821, 9.78338, -0.26723, -0.855812, 2.00263, -1.15678, 0.0333424)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_55vu7"]
+points = PackedVector3Array(-1.11118, -1.15678, -6.63728, -1, 0.98559, -6.03086, 1.14742, -0.952458, -0.907793, -1.11118, -1.15678, 6.70396, -1, 0.98559, 6.09754, 1.16796, 0.945185, 0.993139, 0.95957, -0.953127, 3.04764, 0.66722, 1.28868, 4.47868, -1.11118, 1.28868, 0.922671, -0.888758, 1.06641, -6.63728, -0.666338, -1.15678, 6.48065, 1, 0.82308, -0.773823, -0.888758, -1.15678, -6.63728, 1.16705, -0.973872, 0.992316, -0.819936, 1.00526, 6.24512, 0.000679985, 1.28868, 4.924, 0.609275, -1.0176, 4.01494, 0.935878, 1.09272, 2.96341, -0.505774, 1.23617, -0.142852, 0.194156, 1.1689, 0.0333424, -0.888758, -1.15678, 6.70396, 0.22262, 1.28868, 4.924)
+
+[node name="Mess" type="RigidBody3D"]
+process_mode = 4
+collision_layer = 8
+script = ExtResource("1_xderw")
+metadata/_custom_type_script = "uid://dspre5ccgi35d"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.078, 0, 0, 0, 0.078, 0, 0, 0, 0.078, 0, 0, 0)
+mesh = ExtResource("2_xderw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.078, 0, 0, 0, 0.078, 0, 0, 0, 0.078, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_wqxr1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.078, 0, 0, 0, 0.078, 0, 0, 0, 0.078, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_55vu7")

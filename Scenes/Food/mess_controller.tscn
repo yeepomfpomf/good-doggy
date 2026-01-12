@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://rr8ik8trwa2"]
+
+[ext_resource type="Script" uid="uid://cvw05s7fwh6tr" path="res://Scripts/Food/mess_Controller.gd" id="1_ke743"]
+
+[node name="MessController" type="Node3D"]
+script = ExtResource("1_ke743")

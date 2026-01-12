@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://e2cxo1pwyf5p"]
+
+[ext_resource type="Script" uid="uid://c80i63dj0rjjl" path="res://Scripts/Food/Food.gd" id="1_xbqg3"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_bbkwv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xbqg3"]
+radius = 0.7
+
+[node name="Sphere" type="Node3D" node_paths=PackedStringArray("area3d", "rootNode")]
+script = ExtResource("1_xbqg3")
+area3d = NodePath("Area3D")
+rootNode = NodePath(".")
+health = 200.0
+metadata/_custom_type_script = "uid://c80i63dj0rjjl"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_bbkwv")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("SphereShape3D_xbqg3")

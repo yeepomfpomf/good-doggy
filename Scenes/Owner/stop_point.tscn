@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://bucaj5kqf01mj"]
+
+[ext_resource type="Script" uid="uid://dgn641gelto46" path="res://Scripts/Owner/stop_point.gd" id="1_itjaq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_itjaq"]
+size = Vector3(5, 5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_itjaq"]
+transparency = 1
+albedo_color = Color(1, 0, 0, 0.564706)
+
+[sub_resource type="BoxMesh" id="BoxMesh_itjaq"]
+material = SubResource("StandardMaterial3D_itjaq")
+size = Vector3(5, 5, 1)
+
+[node name="StopPoint" type="Area3D"]
+transform = Transform3D(0.245307, 0, 0.969445, 0, 1, 0, -0.969445, 0, 0.245307, 0, 0, 0)
+collision_layer = 16
+collision_mask = 16
+script = ExtResource("1_itjaq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_itjaq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_itjaq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

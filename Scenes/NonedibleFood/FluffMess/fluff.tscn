@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://dhm1dc0lihf3o"]
+
+[ext_resource type="Script" uid="uid://dspre5ccgi35d" path="res://Scripts/Food/mess.gd" id="1_54fki"]
+[ext_resource type="ArrayMesh" uid="uid://c568e2v5qrxkg" path="res://Assets/NonedibleFood/Fluff/fluff.tres" id="2_nji6k"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_i6rjq"]
+points = PackedVector3Array(-0.0959845, -0.193105, 0.0186312, -0.0067177, -0.183934, 0.0834911, -0.0949378, -0.19236, 0.0478145, -0.141017, -0.159434, 0.0719802, -0.123169, -0.0329428, -0.192034, 0.0329166, -0.0329428, -0.192034, -0.0067177, -0.183934, 0.00671442, 0.0329166, -0.144274, 0.123115, -0.0369048, -0.183934, 0.0834911, 0.140334, -0.0551076, -0.0329837, -0.0533204, -0.144274, 0.123115, -0.0319746, 0.0884053, 0.142706, -0.0158344, 0.135747, 0.152594, -0.0533204, 0.152599, 0.0827164, -0.123169, 0.05328, -0.192034, -0.0914399, -0.00123523, -0.223726, 0.00118713, -0.00123523, -0.223726, 0.0329166, 0.123125, -0.192034, 0.0329166, -0.144274, -0.0329468, 0.123147, -0.0329428, 0.123115, 0.123147, 0.0827203, 0.152594, 0.13108, 0.112939, -0.0329837, 0.138957, 0.150399, 0.0906117, 0.0868182, 0.135577, 0.153184, 0.0899306, 0.15199, 0.137873, -0.0158344, 0.152599, 0.135733, -0.0533204, 0.123125, -0.192034, -0.0401824, 0.091417, -0.223726, -0.0914399, 0.0401503, -0.223726, 0.00118713, 0.091417, -0.223726)
+
+[node name="Fluff" type="RigidBody3D"]
+collision_layer = 0
+script = ExtResource("1_54fki")
+metadata/_custom_type_script = "uid://dspre5ccgi35d"
+
+[node name="Fluff" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+mesh = ExtResource("2_nji6k")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_i6rjq")

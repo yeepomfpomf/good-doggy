@@ -1,0 +1,167 @@
+[gd_scene load_steps=14 format=4 uid="uid://bq03i1wjt2ucg"]
+
+[ext_resource type="Script" uid="uid://dk6j1hgefo4v4" path="res://Scripts/Food/RigidBody_Food.gd" id="2_31pog"]
+[ext_resource type="ArrayMesh" uid="uid://cm84en2hveg4e" path="res://Assets/Food/ComposhCookies/DogBiscuitsEmpty.tres" id="3_5boyv"]
+[ext_resource type="Texture2D" uid="uid://pkn1kopn8ya2" path="res://Assets/BensMegaFile/PropPack3/GoodBoyPropsNum3_ComposhCookies.png" id="4_xfr8v"]
+[ext_resource type="PackedScene" uid="uid://de4il177begx1" path="res://Scenes/Food/DogTreat/DogTreat.tscn" id="5_5boyv"]
+[ext_resource type="Script" uid="uid://cvw05s7fwh6tr" path="res://Scripts/Food/mess_Controller.gd" id="5_31pog"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t85qo"]
+size = Vector3(2, 2.10631, 2.58197)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xdqs6"]
+resource_name = "DogTreatBox"
+cull_mode = 2
+albedo_color = Color(0.447056, 0.843138, 0.898039, 1)
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rax3d"]
+resource_name = "DogTreatBox.001"
+cull_mode = 2
+albedo_color = Color(0.390459, 0.610053, 0.898105, 1)
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rpphn"]
+resource_name = "Material.059"
+cull_mode = 2
+albedo_texture = ExtResource("4_xfr8v")
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k5820"]
+resource_name = "BoxDogBottom"
+cull_mode = 2
+albedo_color = Color(0.906332, 0.906332, 0.906332, 1)
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ldq3q"]
+_surfaces = [{
+"aabb": AABB(-0.537574, -0.396484, -0.243472, 1.07515, 1.22077, 0.486944),
+"format": 34359742465,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAwACAAEABAADAAEAAAAEAAEABAAFAAMAAAAFAAQAAwAGAAIAAAAHAAUAAgAGAAgACQAHAAAAAgAKAAAAAAAKAAkAAgALAAoACQAKAAsACQAMAAcADQALAAIACQALAA0AAgAIAA0ADgAMAAkADgAJAA0ADgAPAAwADgANABAAEAANAAgAEAAIABEA"),
+"name": "DogTreatBox",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("cJ4JP///Sj8AAACAcJ4Jv///Sj+1UHk+cJ4Jv///Sj8AAACAcJ4Jv///yr61UHk+cJ4JP///Sj+1UHk+cJ4JP///yr61UHk+cJ4Jv///yr4AAACAcJ4JP///yr4AAACAcJ4Jv///yr61UHm+cJ4JP///Sj+1UHm+cJ4JP3MEUz8AAACAcJ4Jv3MEUz8AAACAcJ4JP///yr61UHm+cJ4Jv///Sj+1UHm+OdXbPixMLz+1UHm+OdXbPixMr761UHm+OdXbvixMLz+1UHm+OdXbvixMr761UHm+")
+}, {
+"aabb": AABB(-0.429361, -0.684756, -0.243472, 0.858722, 1.36951, 1e-05),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"name": "DogTreatBox.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAAAAAAD/////AAAAAAAA//8AAAAA//8AAAAAAAA=")
+}, {
+"aabb": AABB(-0.530638, -0.786697, 0.244474, 1.06338, 1.57312, 1e-05),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"name": "Material.059",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAAAAAAD/////hgEAAP//AAAAAAAAAAD//4YBAAA=")
+}, {
+"aabb": AABB(-0.537574, -0.792969, -0.243472, 1.07515, 0.450591, 0.486944),
+"format": 34896613377,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAQAEAAMAAgADAAUAAQAGAAQAAAAGAAEABgAHAAQABgAAAAcAAAAIAAcAAAAJAAgACQAAAAIACgAIAAkACgAJAAsACQACAAwACwAJAAwADAACAAUACwAMAA0ADAAFAA4ADQAMAA4ADQAOAA8A"),
+"name": "BoxDogBottom",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("AAAAAP9/AAD//wAA//8AAP//AAD/fwAA//9B4f//AAAAAEHh//8AAP//QeH/fwAAAAAAAP//AAAAAEHh/38AAAAAQeEAAAAAAAAAAAAAAADEGf//AAAAAMQZej0AAAAA//8AAAAAAAA65no9AAAAAP//QeEAAAAAOub//wAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ungk0"]
+resource_name = "GoodBoyPropsNum3_Cube_115"
+_surfaces = [{
+"aabb": AABB(-0.537574, -0.396484, -0.243472, 1.07515, 1.22077, 0.486944),
+"attribute_data": PackedByteArray("AAAgPwAAwD4AAGA/AACAPgAAYD8AAMA+AAAgPwAAgD4AACA/AADAPgAAID8AAMA+AAAgPwAAAD8AAOA+AADAPgAA4D4AAAA/AADgPgAAgD4AACA/AACAPgAAID8AAAA/AABgPwAAwD4AAGA/AAAAPwAAID8AAMA+AAAgPwAAQD8AACA/AABgPwAAID8AAGA/AADgPgAAQD8AAOA+AABgPwAA4D4AAIA/AAAgPwAAgD8AAGA/AADAPgAAID8AAMA+AAAgPwAAwD4AAGA/AADAPhWiGz8IcQY/AAAgPwAAQD8Uohs/9445PwAA4D4AAEA/7F3kPveOOT8AACA/AAAAPwAA4D4AAAA/7l3kPglxBj8AACA/AACAPgAA4D4AAAAAAAAgPwAAAAAAAOA+AACAPg=="),
+"format": 34359742487,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABgAHAAQABgAIAAcABAAHAAkABAAJAAoACwAMAA0ACwAOAAwADwAQABEAEQASAA8AEQATABIAFAATABEAFAARABUAFgAXABgAFgAZABcAGgAbABwAHAAbAB0AHAAdAB4AGgAfABsAGgAgAB8AGgAhACAAIgAjACQAIgAlACMA"),
+"material": SubResource("StandardMaterial3D_xdqs6"),
+"name": "DogTreatBox",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 38,
+"vertex_data": PackedByteArray("cJ4JP///Sj8AAACAcJ4Jv///Sj+1UHk+cJ4Jv///Sj8AAACAcJ4JP///Sj+1UHk+cJ4JP///Sj8AAACAcJ4JP3MEUz8AAACAcJ4JP///Sj+1UHm+cJ4JP///yr4AAACAcJ4JP///yr61UHm+cJ4JP///yr61UHk+cJ4JP///Sj+1UHk+cJ4JP///Sj+1UHm+cJ4Jv3MEUz8AAACAcJ4Jv///Sj+1UHm+cJ4JP3MEUz8AAACAcJ4Jv///Sj+1UHm+cJ4Jv3MEUz8AAACAcJ4Jv///Sj8AAACAcJ4Jv///yr61UHm+cJ4Jv///yr4AAACAcJ4Jv///yr61UHk+cJ4Jv///Sj+1UHk+cJ4Jv///Sj8AAACAcJ4JP3MEUz8AAACAcJ4JP///Sj8AAACAcJ4Jv3MEUz8AAACAOdXbPixMLz+1UHm+cJ4Jv///Sj+1UHm+OdXbvixMLz+1UHm+cJ4Jv///yr61UHm+OdXbvixMr761UHm+cJ4JP///Sj+1UHm+cJ4JP///yr61UHm+OdXbPixMr761UHm+cJ4JP///Sj+1UHk+cJ4Jv///yr61UHk+cJ4Jv///Sj+1UHk+cJ4JP///yr61UHk+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7////9//3///////3////+/////f/9///////9//3///////3//f///////f/9///////9//3///5aO//8AAP+/lo7//wAA/7+Wjv//AAD/v5aO//8AAP+/AAD/f/9///8AAP9/////vwAA/3//f///AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9/////f/9/////P/9//3////8//3//f////z//f/9/////P///////f/7///////9//v///////3//////////f/////////9//////////3/+////////f/7///////9//v//f/9//3////9//3//f////3//f/9/////f/9//3///w==")
+}, {
+"aabb": AABB(-0.429361, -0.684756, -0.243472, 0.858722, 1.36951, 1e-05),
+"attribute_data": PackedByteArray("XWSOuaGbcIahm465XWRwhg=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_rax3d"),
+"name": "DogTreatBox.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAAAA////////AAD//wAA//8AAP////8AAAAA////v/+//7//v/+//7//v/+/")
+}, {
+"aabb": AABB(-0.530638, -0.786697, 0.244474, 1.06338, 1.57312, 1e-05),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_rpphn"),
+"name": "Material.059",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAAAAAID/////hgEAgP//AAAAAACAAAD//4YBAID/f////3////9/////f///")
+}, {
+"aabb": AABB(-0.537574, -0.792969, -0.243472, 1.07515, 0.450591, 0.486944),
+"attribute_data": PackedByteArray("/x//X/9f/z//X/9f/x//P/8f/3//X/9/LnKOuf9f/79dZI65/2//v/9f/39dZHCG/2//fy5ycIb/X////2//3/9v////X//f/2//v/9f/7//X/9//2//X/9v/3//X/9f/2//P/9f/z//X/8//28AAP9v/z//XwAA"),
+"format": 34896613399,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIABAACAAUABgAHAAgABgAJAAcACAAHAAoACAAKAAsACwAKAAwACwAMAA0ADgAPABAADgARAA8AEQASAA8AEQATABIAFAAVABYAFAAXABUAFwAYABUAFwAZABgAGgAbABwAGgAdABsA"),
+"material": SubResource("StandardMaterial3D_k5820"),
+"name": "BoxDogBottom",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 30,
+"vertex_data": PackedByteArray("AAAAAP9//7///wAA////v///AAD/f/+/AAAAAP///78AAAAAAAD/v///AAAAAP+/xBn//wAA//8AAAAAAAD//8QZej0AAP//AABB4QAA/////wAAAAD//zrmej0AAP////9B4QAA//865v//AAD//wAAAAD//1TVAABB4f9/VNUAAEHh//9U1QAAAAD/f1TVAABB4QAAVNUAAAAAAABU1f//AAAAAFTV//9B4f9/VNX//0HhAABU1f//AAD/f1TV//9B4f//VNX//wAA//9U1f//AAD///+/AABB4f///7///0Hh////vwAAAAD///+/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//79U1VTVVNVU1VTVVNVU1VTVVNVU1VTVVNWqKqoqqiqqKqoqqiqqKqoqqiqqKqoqqir/////////////////////")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ldq3q")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_j4sia"]
+points = PackedVector3Array(-0.537574, -0.792969, -0.243472, 0.537574, -0.792969, -0.243472, -0.537574, -0.792969, 0.243471, -0.537574, 0.792942, -0.243472, 0.537574, -0.792969, 0.243471, 0.537574, 0.792942, -0.243472, -0.530733, -0.786795, 0.244426, -0.530733, 0.786293, 0.244474, -0.537574, 0.792942, 0.243471, -0.537574, 0.824287, -2.45422e-05, 0.532733, -0.786795, 0.244426, 0.537574, 0.792942, 0.243471, 0.532733, 0.786293, 0.244474, 0.537574, 0.824287, -2.45422e-05)
+
+[node name="ComposhCookies" type="Node3D" node_paths=PackedStringArray("rigidBody", "mesh", "area3d", "rootNode", "messController")]
+script = ExtResource("2_31pog")
+rigidBody = NodePath("ComposhCookiesFood")
+mesh = NodePath("ComposhCookiesFood/DogBiscuitsFull")
+destroyedMesh = ExtResource("3_5boyv")
+area3d = NodePath("ComposhCookiesFood/Area3D")
+rootNode = NodePath("ComposhCookiesFood")
+messController = NodePath("ComposhCookiesFood/MessController")
+metadata/_custom_type_script = "uid://dk6j1hgefo4v4"
+
+[node name="ComposhCookiesFood" type="RigidBody3D" parent="."]
+
+[node name="Area3D" type="Area3D" parent="ComposhCookiesFood"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ComposhCookiesFood/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11015, 0.508821)
+shape = SubResource("BoxShape3D_t85qo")
+
+[node name="DogBiscuitsFull" type="MeshInstance3D" parent="ComposhCookiesFood"]
+mesh = SubResource("ArrayMesh_ungk0")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ComposhCookiesFood"]
+shape = SubResource("ConvexPolygonShape3D_j4sia")
+
+[node name="MessController" type="Node3D" parent="ComposhCookiesFood"]
+script = ExtResource("5_31pog")
+messObjectCount = Dictionary[PackedScene, int]({
+ExtResource("5_5boyv"): 3
+})
+metadata/_custom_type_script = "uid://cvw05s7fwh6tr"

@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://w60pxtpjh3cj"]
+
+[ext_resource type="ArrayMesh" uid="uid://cmhv8xbby14ce" path="res://Assets/NonedibleFood/Books/Paper/PaperMesh.tres" id="1_s7ovf"]
+[ext_resource type="Script" uid="uid://bow6wcc1e0g5s" path="res://Scripts/messParticles.gd" id="2_71rav"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pnrsu"]
+direction = Vector3(0, 1, 0)
+spread = 60.0
+initial_velocity_min = 10.0
+initial_velocity_max = 20.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+collision_mode = 1
+collision_friction = 0.0
+collision_bounce = 0.0
+
+[node name="GPUParticles3D" type="GPUParticles3D"]
+emitting = false
+amount = 100
+lifetime = 2.0
+one_shot = true
+explosiveness = 0.9
+draw_order = 3
+process_material = SubResource("ParticleProcessMaterial_pnrsu")
+draw_pass_1 = ExtResource("1_s7ovf")
+script = ExtResource("2_71rav")
+
+[node name="Timer" type="Timer" parent="."]

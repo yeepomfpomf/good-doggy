@@ -1,0 +1,112 @@
+[gd_scene load_steps=11 format=4 uid="uid://b3r44ctjlvspo"]
+
+[ext_resource type="Script" uid="uid://dk6j1hgefo4v4" path="res://Scripts/Food/RigidBody_Food.gd" id="1_xlteb"]
+[ext_resource type="Script" uid="uid://cvw05s7fwh6tr" path="res://Scripts/Food/mess_Controller.gd" id="2_cpb5c"]
+[ext_resource type="Texture2D" uid="uid://dasf4eglttj6t" path="res://Assets/BensMegaFile/PropPack2/GoodBoyPropsNum2_Envolope.png" id="3_8ww0s"]
+[ext_resource type="PackedScene" uid="uid://b4345vgcv6kfw" path="res://Scenes/NonedibleFood/Letter/Mess/envelope_piece.tscn" id="3_cpb5c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i32md"]
+size = Vector3(1.34375, 0.609375, 0.675537)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6u4af"]
+resource_name = "pap"
+cull_mode = 2
+albedo_texture = ExtResource("3_8ww0s")
+roughness = 0.5
+texture_filter = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hc8er"]
+resource_name = "Paper"
+cull_mode = 2
+albedo_color = Color(0.893764, 0.906348, 0.85905, 1)
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_swcpe"]
+_surfaces = [{
+"aabb": AABB(-0.538685, -0.287729, -0.0285925, 1.07592, 0.622246, 1e-05),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"name": "pap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("/v8AAMgQAAAAAP//AAAAAAAAAAAAAAAA/////34OAAA=")
+}, {
+"aabb": AABB(-0.548152, -0.299383, -0.0254191, 1.09853, 0.640037, 0.0841103),
+"format": 34359742465,
+"index_count": 54,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEABAACAAEAAAAFAAMAAwAFAAQABQAAAAYABgAAAAIABQAGAAcABQAIAAQABQAHAAgABAAIAAIABwAGAAkABwAJAAgABgACAAkAAgAIAAoACQAKAAgAAgAKAAkA"),
+"name": "Paper",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 11,
+"vertex_data": PackedByteArray("slMMv8hImb4w19Y8slMMvzZqrj7IO9C8slMMvzZqrj4w19Y8slMMv8hImb7IO9C8vuUMPzZqrj7IO9C8vuUMP8hImb7IO9C8wBkYu8hImb4w19Y8vuUMP8hImb4w19Y8vuUMPzZqrj4w19Y8AIjyulzNpjww19Y8AIjyulzNpjwcZnA9")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lxxg0"]
+resource_name = "GoodBoyPropsNum2_Cube_089"
+_surfaces = [{
+"aabb": AABB(-0.538685, -0.287729, -0.0285925, 1.07592, 0.622246, 1e-05),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_6u4af"),
+"name": "pap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("/v8AAMgQ//8AAP//AAD//wAAAAAAAP///////34O////f////3////9/////f///")
+}, {
+"aabb": AABB(-0.548152, -0.299383, -0.0254191, 1.09853, 0.640037, 0.0841103),
+"attribute_data": PackedByteArray("AADAPgAAgD8AACA/AABAPwAAID8AAIA/AADAPgAAQD8AAMA+AABAPwAAID8AAAA/AAAgPwAAQD8AAMA+AAAAPwAAwD4AAAA/AAAgPwAAgD4AACA/AAAAPwAAwD4AAIA+AADAPgAAgD7+8f8+QJ7+PQAAID8AAIA+AADAPiBm/j0AACA/AAAAAAAAwD4AAAAAAAAAPgAAgD4AAMA+AAAAPwAAAD4AAAA/EjN/PgAAgD4AAMA+AACAPgAAID8AAAA/AABgPwAAgD4AAGA/AAAAPwAAID8AAIA+AAAgPwAAAAAAACA/AACAPv7x/z5Anv49/vH/PkCe/j3+8f8+QJ7+PQAAID8AAIA+AAAgPwAAAAD+8f8+QJ7+Pf7x/z5Anv49"),
+"format": 34359742487,
+"index_count": 54,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0ADwAQAA0ADwARABAAEgATABQAEwASABUAEwAVABYAFwAYABkAFwAaABgAGwAcAB0AHgAfACAAIQAiACMA"),
+"material": SubResource("StandardMaterial3D_hc8er"),
+"name": "Paper",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 36,
+"vertex_data": PackedByteArray("slMMv8hImb4w19Y8slMMvzZqrj7IO9C8slMMvzZqrj4w19Y8slMMv8hImb7IO9C8slMMv8hImb7IO9C8vuUMPzZqrj7IO9C8slMMvzZqrj7IO9C8vuUMP8hImb7IO9C8vuUMP8hImb7IO9C8vuUMPzZqrj4w19Y8vuUMPzZqrj7IO9C8vuUMP8hImb4w19Y8vuUMP8hImb4w19Y8AIjyulzNpjww19Y8vuUMPzZqrj4w19Y8wBkYu8hImb4w19Y8slMMvzZqrj4w19Y8slMMv8hImb4w19Y8slMMv8hImb4w19Y8vuUMP8hImb7IO9C8slMMv8hImb7IO9C8wBkYu8hImb4w19Y8vuUMP8hImb4w19Y8vuUMPzZqrj7IO9C8slMMvzZqrj4w19Y8slMMvzZqrj7IO9C8vuUMPzZqrj4w19Y8slMMvzZqrj4w19Y8vuUMPzZqrj4w19Y8AIjyulzNpjwcZnA9AIjyulzNpjww19Y8AIjyulzNpjwcZnA9vuUMPzZqrj4w19Y8slMMvzZqrj4w19Y8AIjyulzNpjwcZnA9AIjyulzNpjww19Y8AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9//////////3//////////f/////////9//////////3///////3//f///////f/9///////9//3///////3//f////3//f/9//v//f/9//3/+//9//3//f////3//f/9//v//f/9//3////9//3//f////38AAP///7//fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3/Fizl0/v//f8WLOXT+//9/xYs5dP7//K78Lv///7/8rvwu////v/yu/C7///+/sFBOL////7+wUE4v////v7BQTi////+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_swcpe")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6v1hr"]
+points = PackedVector3Array(0.550381, 0.340591, 0.0262246, -0.00189662, 0.0203221, 0.0586911, 0.550381, -0.299383, 0.0262246, 0.550381, 0.340591, -0.0254227, -0.548152, 0.340591, 0.0262246, -0.548152, -0.299383, 0.0262246, 0.550381, -0.299383, -0.0254227, 0.537154, 0.334514, -0.0285925, -0.548152, 0.340591, -0.0254227, -0.548152, -0.299383, -0.0254227, 0.537154, -0.28773, -0.0285925, -0.538689, 0.334514, -0.0285925, -0.538689, -0.28773, -0.0285925)
+
+[node name="Envelope" type="Node3D" node_paths=PackedStringArray("rigidBody", "mesh", "area3d", "rootNode", "messController")]
+script = ExtResource("1_xlteb")
+rigidBody = NodePath("Envelope")
+mesh = NodePath("Envelope/Envolope")
+area3d = NodePath("Envelope/Area3D")
+rootNode = NodePath("Envelope")
+scoreAmount = 75.0
+health = 15.0
+messController = NodePath("Envelope/MessController")
+metadata/_custom_type_script = "uid://dk6j1hgefo4v4"
+
+[node name="Envelope" type="RigidBody3D" parent="."]
+
+[node name="Area3D" type="Area3D" parent="Envelope"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Envelope/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0454101, 0)
+shape = SubResource("BoxShape3D_i32md")
+
+[node name="MessController" type="Node3D" parent="Envelope"]
+script = ExtResource("2_cpb5c")
+messObjectCount = Dictionary[PackedScene, int]({
+ExtResource("3_cpb5c"): 10
+})
+metadata/_custom_type_script = "uid://cvw05s7fwh6tr"
+
+[node name="Envolope" type="MeshInstance3D" parent="Envelope"]
+mesh = SubResource("ArrayMesh_lxxg0")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Envelope"]
+shape = SubResource("ConvexPolygonShape3D_6v1hr")

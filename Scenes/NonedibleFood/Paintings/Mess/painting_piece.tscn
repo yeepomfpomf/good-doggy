@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=4 uid="uid://disxtw63h74pu"]
+
+[ext_resource type="Script" uid="uid://dspre5ccgi35d" path="res://Scripts/Food/mess.gd" id="1_bpufv"]
+[ext_resource type="Material" uid="uid://m4dau3txlx5a" path="res://Assets/NonedibleFood/Paintings/painting_piece_Mat.tres" id="2_n3lim"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0nbeg"]
+_surfaces = [{
+"aabb": AABB(-1, -1.57754, -2.51407, 2.65726, 2.57754, 7.6281),
+"format": 34896613377,
+"index_count": 132,
+"index_data": PackedByteArray("CwAMAAIAAQACAAwACwANAAwADQABAAwADgALAAIAAQADAAIADgACAAMABAADAAEABAAPAAMADQAQAAEAEAAEAAEABQAPAAQAEAAFAAQAEQADAA8AEQAOAAMABQARAA8AEgAOABEABgARAAUABgASABEAEwAFABAAEwAGAAUACQASAAYAFAATABAAFAAQAA0ABwAGABMABwAJAAYAFQATABQAFQAHABMAAAAVABQAFgAUAA0AAAAUABYAFgANAAsAFQAAAAgACAAAABYAFQAIAAcAFwAWAAsACAAWABcAFwALAA4AEgAXAA4ACgAIABcACgAXABIABwAIAAoACQAKABIABwAKAAkA"),
+"lods": [0.657245, PackedByteArray("AAABAAIAAQADAAIAAwAAAAIABAADAAEABQADAAQABQAEAAEABgADAAUAAQAGAAUABgAAAAMAAAAHAAEABwAGAAEABwAAAAgABwAJAAYACgAIAAAABwAIAAoACgAAAAYABwAKAAkACQAKAAYA")],
+"name": "Painting",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AABcOce2AADYYUXh9Y8AAGgQvMf//wAA2GFF4Zi8AAC9wv//o08AAP//yL2jTwAAvcKSe2YoAACgPwAAn2IAAKA/AABCjwAArcAwOQAAAACtwDA5oiwAAIgAo6Ly5QAAaBC8x1zTAACIAKOi4bsAAAhi1rDXvQAAvcL//0Z8AAAIYtawNJEAAP//yL1GfAAAvcKSewlVAADXYbR5HF8AAAAAknt2nQAAAABcOSSKAAAAAJJ7KMcAANdhtHm/iwAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_n3lim"]
+resource_name = "GoodBoyPropsNum2_Cube_023"
+_surfaces = [{
+"aabb": AABB(-1, -1.57754, -2.51407, 2.65726, 2.57754, 7.6281),
+"attribute_data": PackedByteArray("/1////+ff5//n////19/n6qK/3//n/9/VHX/f6qK/3//X/9//59/IP9fAAD/nwAAqor/f/+f/39Udf9/qor/f/9f/z//X38g/1//f/9f/z9/QP9//1//f39A/z9/v/9/f7//P//f/z//n/9/f0D/f/8f/z9/QP8/qor///+f/7+qiv+/qop/n/+f/z+qiv8/qop/IP+ffyCqigAA/9//f1R1AABUdX8gVHV/IKqKAACqin8gVHUAAFR1/z9Udf9/qor/P1R1/z//X3+fVHX/f1R1f59UdX+fqop/n1R1/79Udf///1//v1R1//+qiv+/qor//1R1/79Udf+/qop/n6qK/79UdX+f/1//v1R1f59Udf+/VHX/P6qKfyCqiv8/VHV/IP9f/z9UdX8gVHX/P/9ffyB/v/8/f7//f/+f/z//H/9/qor/P/+f/z+qin8gqor/v/+ff5//n/+/qop/nw=="),
+"format": 34896613399,
+"index_count": 132,
+"index_data": PackedByteArray("HgAfAAIAHgAgAB8AIQAFAAEAIQAEAAUADAAiAA0ADAAjACIAJAALACUAJAAmAAsAFAAQABUAFAAWABAAFwAZACcAFwAYABkAEQAoACkAEQAKACgAKgArACwAKgAtACsAEgAuAC8AEgATAC4ADgAwAA8ADgAxADAAMgAzADQAMgAIADMANQAHADYANQAGAAcAAAA3ADgAAAA5ADcAOgA7ADwAOgA9ADsAPgA/AEAAPgBBAD8AQgBDAEQAQgADAEMARQBGAEcARQBIAEYASQBKAEsASQBMAEoAGgBNAE4AGgBPAE0AUAAdABsAUAAcAB0AUQAJAFIAUQBTAAkAVABVAFYAVABXAFUA"),
+"lods": [0.657245, PackedByteArray("AAABAAIAAAADAAEABAAFAAEAAwAGAAEAAQAGAAcAAwAIAAYACQAKAAsADAAJAA0ADgAKAAkADgAJAA8AEAAKAA4AEAARAAoAEgATAA4AFAAQABUAFAAWABAAFwAYABkAGgAYABcAGwAcAB0A")],
+"material": ExtResource("2_n3lim"),
+"name": "Painting",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 88,
+"vertex_data": PackedByteArray("AABcOce29MfYYUXh9Y/08mgQvMf//wvAoD8AAJ9ird7//8i9o08a6r3C//+jT/TqvcKSe2Yohs3//8i9o0/bzq3AMDkAAOjP2GFF4Zi8mdEAAFw5x7Z31mgQvMf//xjW///IvaNPA+m9wv//o08D6b3CkntmKL3Y///IvaNPvditwDA5oizaxKA/AABCj0TCrcAwOQAAj/CtwDA5oiyP8KA/AACfYtrErcAwOQAA2sSgPwAAQo/axNhhReH1jy/Y2GFF4Zi8L9hoELzH//8v2L3C//+jT0baoD8AAJ9iMdcAAFw5x7Yx16A/AABCjzHXiACjovLlD8BoELzHXNMawIgAo6LhuyDACGLWsDSRwfC9wv//RnwD6f//yL1GfAPpCGLWsNe9acXYYUXhmLx/wYgAo6Ly5ZncaBC8x1zTL9gAAJJ7KMfYx9dhtHm/i9u+12G0eb+LINmIAKOi8uX52Ahi1rDXvWzZAACSeyjHjNi9wpJ7CVWP8L3CkntmKI/w///IvUZ8vdi9wpJ7CVW92KA/AACfYjvUvcKSe2YoTtDXYbR5HF9/2NdhtHkcX2PQCGLWsDSRNNIAAJJ7dp1+xwAAknsox2TIAABcOSSKFscAAJJ7KMeLwYgAo6Lhu47BiACjovLliMEAAJJ7dp2RwQAAknt2nQ/RCGLWsDSRMdGIAKOi4bvy0NdhtHkcX0rRAABcOSSKjtjXYbR5HF/B2wAAknt2nefWvcKSewlVAs4IYtaw171v0P//yL1GfLPK12G0eb+L8NetwDA5oix30NdhtHm/i3DEvcKSewlVyOGgPwAAQo9XwNhhReGYvEba2GFF4fWPRtq9wv//RnxG2gAAXDkkijHX///IvUZ839y9wv//Rnx63whi1rDXvXjOiACjouG7rtDYYUXh9Y/i02gQvMdc05fQCGLWsDSR39Vmv0vgYM231NirXNd41u/C4b9i4FjBHt9CvaO0l7ZJt5Sqmdb7KogRdA1FLTEEmTe3NJEWtzSRFloDBrlaAwa5JUv0TU8dhSrfDUw53w1MOSVL9E0lS/RNJUv0TcGZFLjBmRS4wZkUuCSXFrmcOp54nDqeeJw6nniHrCbX+62y1qeufNZMymHXtzSRFrc0kRYPFDM2exjPNXMBKsnBmRS4ahheK6Ug8Sl/FALQZxTkz6wUO9AkFJLP3w1MOd8NTDlaAwa5WgMGud7MRMdotcHRDdnRweawjLl1q7a7O77g4HTAxN8rvWjhZaWo7IClmuxNpbTsmKWO7H6rpr8Iq9K/5KuAv7Sq8b+hwmrNfs4lx8y4m9InEffH9hJtymkOOsTIF/7Qlw/eM1gbATICAS82KCA9MSSXFrkklxa5JJcWuZw6nnhgJGsWAiNtFxct+A+stNTO080LxE2wtND11PzA")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_0nbeg")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xffgh"]
+size = Vector3(1, 1.10315, 0.37352)
+
+[node name="PaintingPiece" type="RigidBody3D"]
+script = ExtResource("1_bpufv")
+metadata/_custom_type_script = "uid://dspre5ccgi35d"
+
+[node name="PaintingDebris" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.313337, 0, 0, 0, -0.426238, 0, 0, 0, -0.0483485, 0, 0, 0)
+mesh = SubResource("ArrayMesh_n3lim")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.122864, -0.0676498)
+shape = SubResource("BoxShape3D_xffgh")

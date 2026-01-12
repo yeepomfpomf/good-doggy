@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://3i27egwr5txy"]
+
+[ext_resource type="PackedScene" uid="uid://c6muhvu6iommq" path="res://Assets/BensMegaFile/GoodBoyPropsNum2.glb" id="1_wiikc"]
+
+[node name="GoodBoyPropsNum2" instance=ExtResource("1_wiikc")]
+
+[node name="Door1W" parent="." index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.23084, 5.08497, 7.84723)

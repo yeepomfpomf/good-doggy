@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://clywoghtqk2ds"]
+
+[ext_resource type="Script" uid="uid://c80i63dj0rjjl" path="res://Scripts/Food/Food.gd" id="1_0nne8"]
+[ext_resource type="ArrayMesh" uid="uid://du5isy441fula" path="res://Assets/Food/Wiener/Black Weener.obj" id="2_dhhfd"]
+[ext_resource type="Script" uid="uid://cvw05s7fwh6tr" path="res://Scripts/Food/mess_Controller.gd" id="3_vw6e1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jlpxw"]
+radius = 0.224215
+height = 1.49029
+
+[node name="BlackWiener" type="Node3D" node_paths=PackedStringArray("area3d", "rootNode")]
+script = ExtResource("1_0nne8")
+area3d = NodePath("Area3D")
+rootNode = NodePath(".")
+health = 50.0
+metadata/_custom_type_script = "uid://c80i63dj0rjjl"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.000260701, 0.2, 3.37668e-05, -3.57616e-05, 3.37194e-05, -0.2, -0.2, -0.000260708, 3.57169e-05, 0, 0, 0)
+mesh = ExtResource("2_dhhfd")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.0299667, 0.0736516, 0)
+shape = SubResource("CapsuleShape3D_jlpxw")
+
+[node name="MessController" type="Node3D" parent="."]
+script = ExtResource("3_vw6e1")
+metadata/_custom_type_script = "uid://cvw05s7fwh6tr"

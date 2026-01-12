@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dlovr3timthwb"]
+
+[ext_resource type="PackedScene" uid="uid://e7x32dcwxm8e" path="res://Assets/BensMegaFile/PropPack4/GoodBoyPropsNum4.glb" id="1_yr86t"]
+
+[node name="GoodBoyPropsNum4" instance=ExtResource("1_yr86t")]
